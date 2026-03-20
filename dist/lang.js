@@ -84,87 +84,87 @@
         all: "View all posts"
       }
     },
-    tr: {
-      title: "Site engellendi!",
+    az: {
+      title: "Sayt bloklan\u0131b!",
       header: {
-        title: "Sitemize ho\u015F geldiniz!",
-        menuHome: "Ana Sayfa",
-        menuAbout: "Hakk\u0131m\u0131zda",
-        menuContact: "\u0130leti\u015Fim",
-        button: "Giri\u015F Yap"
+        title: "Sayt\u0131m\u0131za xo\u015F g\u0259lmisiniz!",
+        menuHome: "Ana S\u0259hif\u0259",
+        menuAbout: "Haqq\u0131m\u0131zda",
+        menuContact: "M\u0259lumat",
+        button: "Daxil ol"
       },
       footer: {
-        copyright: "\xA9 2025 1xLanding, Inc. T\xFCm haklar\u0131 sakl\u0131d\u0131r."
+        copyright: "\xA9 2025 1xLanding, Inc. B\xFCt\xFCn h\xFCquqlar qorunur."
       },
       main: {
-        greeting: { html: "<span>Site engellendi,</span> ama kuponun g\xFCvende" },
-        description: "\xC7al\u0131\u015Fan ba\u011Flant\u0131y\u0131 senin i\xE7in bulduk \u2014 \xFCstelik hesab\u0131na \xF6zel bir bonus haz\u0131rlad\u0131k.",
-        button: "\u015Eimdi git",
+        greeting: { html: "<span>Sayt bloklan\u0131b,</span> amma kuponunuz t\u0259hl\xFCk\u0259sizdir." },
+        description: "Sizin \xFC\xE7\xFCn i\u015Fl\u0259k ke\xE7id tapd\u0131q \u2014 \xFCst\u0259lik, hesab\u0131n\u0131z \xFC\xE7\xFCn x\xFCsusi bonus da haz\u0131rlad\u0131q.",
+        button: "\u0130ndi ke\xE7",
         bonus: "+100 \u20BA bonus",
-        erroreSpan: "Engellendi",
-        erroreSpan2: "BTK karar\u0131na g\xF6re hizmete eri\u015Fim"
+        erroreSpan: "Bloklan\u0131b",
+        erroreSpan2: "BTK q\u0259rar\u0131na \u0259sas\u0259n xidm\u0259t\u0259 giri\u015F m\u0259hdudla\u015Fd\u0131r\u0131l\u0131b."
       },
       xbet: {
-        title: "G\xFC\xE7l\xFC Markayla G\xFC\xE7l\xFC Ortakl\u0131klar",
-        description: "1xBet, d\xFCnya \xE7ap\u0131nda tan\u0131nan kul\xFCplerin, sporcular\u0131n ve teknoloji markalar\u0131n\u0131n g\xFCvenilir sponsoru ve i\u015F orta\u011F\u0131d\u0131r."
+        title: "G\xFCcl\xFC marka il\u0259 g\xFCcl\xFC birl\u0259\u015Fm\u0259l\u0259r",
+        description: "1B d\xFCnya \xFCzr\u0259 tan\u0131nm\u0131\u015F klublar\u0131n, etibarl\u0131 texnologiyalar\u0131n v\u0259 texnologiya brendl\u0259rinin sponsoru v\u0259 \u0259m\u0259kda\u015Fl\u0131\u011F\u0131d\u0131r."
       },
       players: {
-        title: "Top T\xFCrkiye oyuncular\u0131",
-        digit1: "oyuncu",
-        digit2: "slot ve bahis se\xE7ene\u011Fi",
-        digit3: "daha \xFClke",
-        digitMiddle: "170\u2019den fazla"
+        title: "\u018Fn yax\u015F\u0131 Az\u0259rbaycan oyun\xE7ular\u0131",
+        digit1: "Ayl\u0131q istifad\u0259\xE7il\u0259r",
+        digit2: "slot v\u0259 m\u0259rc se\xE7imi",
+        digit3: "daha \xE7ox \xF6lk\u0259",
+        digitMiddle: "170-d\u0259n \xE7ox"
       },
       secondary: {
-        button: "Bahis Yap"
+        button: "M\u0259rc et"
       },
       infographics: {
-        title: "H\u0131zl\u0131, Kolay, G\xFCvenli \u2014 kazanman\u0131z i\xE7in haz\u0131r\u0131z",
+        title: "H\u0131zl\u0131, Kolay, G\xFCvenli \u2014 kazanman\u0131z \xFC\xE7\xFCn haz\u0131r\u0131z",
         item1: "H\u0131zl\u0131",
         item2: "Kolay",
         item3: "G\xFCvenli",
-        desc1: "Bahis kuponunuzu 3 t\u0131kta olu\u015Fturun. Canl\u0131 oranlar milisaniyeler i\xE7inde g\xFCncellenir; sayfalar < 1 sn\u2019de a\xE7\u0131l\u0131r.",
-        desc2: "60+ \xF6deme y\xF6ntemi, an\u0131nda TL yat\u0131rma / \xE7ekme. Binlerce ma\xE7 ve marketi ak\u0131ll\u0131 filtrelerle saniyeler i\xE7inde bulun.",
-        desc3: "Cura\xE7ao lisansl\u0131 sertifikal\u0131 bahis sitesi. 256-bit SSL, ba\u011F\u0131ms\u0131z denetimler ve sorumlu oyun politikas\u0131yla verileriniz g\xFCvende."
+        desc1: "M\u0259rc kuponunuzu 3 klikl\u0259 yarad\u0131n. Canl\u0131 \u0259msallar millisaniy\u0259l\u0259rl\u0259 yenil\u0259nir; s\u0259hif\u0259l\u0259r < 1 saniy\u0259 \u0259rzind\u0259 a\xE7\u0131l\u0131r.",
+        desc2: "60+ \xF6d\u0259m\u0259 \xFCsulu, an\u0131nda TL yat\u0131rma / \xE7ekme. Binlerce ma\xE7 ve marketi a\u011F\u0131ll\u0131 filtrelerle saniyeler i\xE7ind\u0259 bulun.",
+        desc3: "Cura\xE7ao lisansl\u0131 sertifikatl\u0131 bahis sitesi. 256-bit SSL, m\xFCst\u0259qil denetimler v\u0259 m\u0259suliyy\u0259tli oyun siyas\u0259ti il\u0259 ba\u011Fl\u0131 m\u0259lumat\u0131n\u0131z qorunur."
       },
       banners: {
-        title: "Kazanmaya \u015Eimdi Ba\u015Fla!"
+        title: "Kazanmaya \u0130ndi Ba\u015Fla!"
       },
       faq: {
-        title: "S\u0131k\xE7a Sorulan Sorular",
-        description: "Cevaplanmam\u0131\u015F sorular\u0131n\u0131z i\xE7in destek ekibimizle e-posta yoluyla ileti\u015Fime ge\xE7in. Size yard\u0131mc\u0131 olmak i\xE7in m\xFCmk\xFCn olan en k\u0131sa s\xFCrede yan\u0131t verece\u011Fiz.",
-        q1: "\xD6deme y\xF6ntemleriniz nelerdir?",
-        a1: "Sipari\u015F verdikten sonra veya sipari\u015F verirken yeni bir hesap olu\u015Fturduysan\u0131z, m\xFC\u015Fteri hesab\u0131n\u0131zda her iki adresi (faturaland\u0131rma ve g\xF6nderim i\xE7in) de d\xFCzenleyebilirsiniz.",
-        q2: "B\xFClteninize nereden abone olabilirim?",
+        title: "Tez-tez Veril\u0259n Suallar",
+        description: "Cavabland\u0131r\u0131lmam\u0131\u015F suallar\u0131n\u0131z \xFC\xE7\xFCn d\u0259st\u0259k komandam\u0131zla e-po\xE7t vasit\u0259sil\u0259 \u0259laq\u0259 saxlay\u0131n. Siz\u0259 k\xF6m\u0259k etm\u0259k \xFC\xE7\xFCn \u0259n q\u0131sa zamanda cavab ver\u0259c\u0259yik.",
+        q1: "\xD6d\u0259ni\u015F \xFCsullar\u0131n\u0131z hans\u0131lard\u0131r?",
+        a1: "Sifari\u015F verdikd\u0259n sonra v\u0259 ya sifari\u015F ver\u0259rk\u0259n yeni hesab yaratm\u0131s\u0131n\u0131zsa, m\xFC\u015Ft\u0259ri hesab\u0131n\u0131zda h\u0259r iki \xFCnvan\u0131 (hesabla\u015Fma v\u0259 \xE7atd\u0131r\u0131lma \xFC\xE7\xFCn) redakt\u0259 ed\u0259 bil\u0259rsiniz.",
+        q2: "B\xFClleteniniz\u0259 haradan abun\u0259 ola bil\u0259r\u0259m?",
         a2: "",
-        q3: "Bir derginin \xFCcretsiz bir kopyas\u0131n\u0131 \xF6rnek olarak sipari\u015F edebilir miyim?",
+        q3: "Jurnal\u0131n pulsuz n\xFCsx\u0259sini n\xFCmun\u0259 kimi sifari\u015F ed\u0259 bil\u0259r\u0259mmi?",
         a3: "",
-        q4: "Telefon veya E-posta yoluyla sipari\u015F kabul ediyor musunuz?",
+        q4: "Telefon v\u0259 ya E-po\xE7t vasit\u0259sil\u0259 sifari\u015F q\u0259bul edirsiniz?",
         a4: "",
-        q5: "Web sitenizde nerede m\xFC\u015Fteri hesab\u0131 a\xE7abilirim?",
+        q5: "Veb sayt\u0131n\u0131zda m\xFC\u015Ft\u0259ri hesab\u0131n\u0131 harada a\xE7a bil\u0259r\u0259m?",
         a5: "",
-        q6: "Sipari\u015F vermek i\xE7in bir hesap olu\u015Fturmam gerekiyor mu?",
+        q6: "Sifari\u015F verm\u0259k \xFC\xE7\xFCn hesab yaratmal\u0131yam?",
         a6: ""
       },
       subscribe: {
-        title: "B\xFCltenimize abone olun i\xE7eriden eri\u015Fim!",
-        description: "Toplulu\u011Fumuza kat\u0131l\u0131n ve heyecan verici f\u0131rsatlar\u0131 asla ka\xE7\u0131rmay\u0131n",
-        placeholder: "E-postan\u0131z\u0131 girin",
-        privacy: "Verilerinize \xF6nem veriyoruz. Gizlilik politikam\u0131z\u0131 okuyun.",
-        button: "Abone Ol"
+        title: "\u0130nsayder \u0259ld\u0259 etm\u0259k \xFC\xE7\xFCn b\xFClletenimiz\u0259 abun\u0259 olun!",
+        description: "\u0130cmam\u0131za qo\u015Fulun v\u0259 maraql\u0131 f\xFCrs\u0259tl\u0259ri he\xE7 vaxt qa\xE7\u0131rmay\u0131n.",
+        placeholder: "E-po\xE7t \xFCnvan\u0131n\u0131z\u0131 daxil edin",
+        privacy: "Biz m\u0259lumatlar\u0131n\u0131zla maraqlan\u0131r\u0131q. m\u0259xfilik siyas\u0259timizi. oxuyun.",
+        button: "Abun\u0259 ol"
       },
       articles: {
         title: "G\xFCncel Haberler ve Rehberler",
         card: {
-          title1: "Etkili \xFCr\xFCn pazarlama teknikleri k\xFC\xE7\xFCk i\u015Fletmeler i\xE7in",
-          excerpt1: "\xDCr\xFCn pazarlamas\u0131n\u0131n d\xFCnyas\u0131na dal\u0131n ve hedef kitlenize etkili bir \u015Fekilde nas\u0131l ula\u015Faca\u011F\u0131n\u0131z\u0131 ve onlarla nas\u0131l etkile\u015Fim kuraca\u011F\u0131n\u0131z\u0131 \xF6\u011Frenin. Mar... ",
-          title2: "Gelir sa\u011Flamak i\xE7in stratejiler",
-          excerpt2: "\xDCr\xFCn fikrinizi d\xF6n\xFC\u015Ft\xFCrmek i\xE7in gerekli ad\u0131mlar\u0131 \xF6\u011Frenin ...",
-          title3: "\xDCr\xFCn geli\u015Ftirme stratejileri",
-          excerpt3: "Y\xF6netmek i\xE7in de\u011Ferli teknikler ve stratejiler \xF6\u011Frenin...",
-          link: "Devam\u0131n\u0131 Oku"
+          title1: "Ki\xE7ik biznesl\u0259r \xFC\xE7\xFCn effektiv m\u0259hsul marketinqi texnikalar\u0131",
+          excerpt1: "M\u0259hsul marketinqi d\xFCnyas\u0131na dal\u0131n v\u0259 h\u0259d\u0259f auditoriyan\u0131za effektiv \u015F\u0259kild\u0259 nec\u0259 \xE7ataca\u011F\u0131n\u0131z\u0131 v\u0259 onlarla nec\u0259 \u0259laq\u0259 quraca\u011F\u0131n\u0131z\u0131 \xF6yr\u0259nin. M\xF6vzular\u0131 ara\u015Fd\u0131r\u0131n: mar... ",
+          title2: "M\u0259hsul g\u0259lirini art\u0131rmaq \xFC\xE7\xFCn strategiyalar",
+          excerpt2: "M\u0259hsul ideyan\u0131z\u0131 realla\u015Fd\u0131rmaq \xFC\xE7\xFCn vacib add\u0131mlar\u0131 \xF6yr\u0259nin ...",
+          title3: "M\u0259hsul inki\u015Faf\u0131 strategiyalar\u0131",
+          excerpt3: "\u0130dar\u0259 etm\u0259k \xFC\xE7\xFCn d\u0259y\u0259rli texnika v\u0259 strategiyalar\u0131 \xF6yr\u0259nin...",
+          link: "Daha \u0259trafl\u0131"
         },
-        all: "T\xFCm yaz\u0131lar\u0131 g\xF6r\xFCnt\xFCle"
+        all: "B\xFCt\xFCn yaz\u0131lara bax"
       }
     }
   };
@@ -178,7 +178,7 @@
     document.body.style.textAlign = "";
   }
   function getLanguage() {
-    return localStorage.getItem("lang") || "en";
+    return localStorage.getItem("lang") || "az";
   }
   function applyTranslations(lang) {
     const t = translations[lang];

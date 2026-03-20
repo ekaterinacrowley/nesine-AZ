@@ -2,26 +2,26 @@
 
 const translations = {
   en: {
-  title: "Site blocked!",
+    title: "Site blocked!",
 
     header: {
       title: "Welcome to our site!",
       menuHome: "Blog",
       menuAbout: "About",
-      menuContact: "Information", 
+      menuContact: "Information",
       button: "Sign in"
     },
     footer: {
       copyright: "© 2025 1xLanding, Inc. All rights reserved."
     },
-   main: {
-        greeting: { html: "<span>Site blocked,</span> but your coupon is safe." },
-        description: "We found a working link for you - plus, we prepared a special bonus for your account.",
-        button: "Go now",
-        bonus: "bonus +100 ₺",
-        erroreSpan: "Blocked",
-        erroreSpan2: "Service access restricted according to BTK decision."
-      },
+    main: {
+      greeting: { html: "<span>Site blocked,</span> but your coupon is safe." },
+      description: "We found a working link for you - plus, we prepared a special bonus for your account.",
+      button: "Go now",
+      bonus: "bonus +100 ₺",
+      erroreSpan: "Blocked",
+      erroreSpan2: "Service access restricted according to BTK decision."
+    },
     xbet: {
       title: "Strong Partnerships with a Strong Brand",
       description: "1xBet is a trusted sponsor and business partner of world-renowned clubs, athletes, and technology brands."
@@ -85,94 +85,91 @@ const translations = {
       },
       all: "View all posts"
     }
-  }, 
-  tr: {
-    title: "Site engellendi!",
+  },
+  az: {
+    title: "Sayt bloklanıb!",
     header: {
-      title: "Sitemize hoş geldiniz!",
-      menuHome: "Ana Sayfa",
-      menuAbout: "Hakkımızda",
-      menuContact: "İletişim",
-      button: "Giriş Yap"
+      title: "Saytımıza xoş gəlmisiniz!",
+      menuHome: "Ana Səhifə",
+      menuAbout: "Haqqımızda",
+      menuContact: "Məlumat",
+      button: "Daxil ol"
     },
     footer: {
-      copyright: "© 2025 1xLanding, Inc. Tüm hakları saklıdır."
+      copyright: "© 2025 1xLanding, Inc. Bütün hüquqlar qorunur."
     },
     main: {
-        greeting: { html: "<span>Site engellendi,</span> ama kuponun güvende" },
-        description: "Çalışan bağlantıyı senin için bulduk — üstelik hesabına özel bir bonus hazırladık.",
-        button: "Şimdi git",
-        bonus: "+100 ₺ bonus",
-        erroreSpan: "Engellendi",
-        erroreSpan2: "BTK kararına göre hizmete erişim"
-      },
+      greeting: { html: "<span>Sayt bloklanıb,</span> amma kuponunuz təhlükəsizdir." },
+      description: "Sizin üçün işlək keçid tapdıq — üstəlik, hesabınız üçün xüsusi bonus da hazırladıq.",
+      button: "İndi keç",
+      bonus: "+100 ₺ bonus",
+      erroreSpan: "Bloklanıb",
+      erroreSpan2: "BTK qərarına əsasən xidmətə giriş məhdudlaşdırılıb."
+    },
     xbet: {
-      title: "Güçlü Markayla Güçlü Ortaklıklar",
-      description: "1xBet, dünya çapında tanınan kulüplerin, sporcuların ve teknoloji markalarının güvenilir sponsoru ve iş ortağıdır."
+      title: "Güclü marka ilə güclü birləşmələr",
+      description: "1B dünya üzrə tanınmış klubların, etibarlı texnologiyaların və texnologiya brendlərinin sponsoru və əməkdaşlığıdır."
     },
     players: {
-      title: "Top Türkiye oyuncuları",
-      digit1: "oyuncu",
-      digit2: "slot ve bahis seçeneği",
-      digit3: "daha ülke",
-      digitMiddle: "170’den fazla"
+      title: "Ən yaxşı Azərbaycan oyunçuları",
+      digit1: "Aylıq istifadəçilər",
+      digit2: "slot və mərc seçimi",
+      digit3: "daha çox ölkə",
+      digitMiddle: "170-dən çox"
     },
     secondary: {
-      button: "Bahis Yap"
+      button: "Mərc et"
     },
     infographics: {
-      title: "Hızlı, Kolay, Güvenli — kazanmanız için hazırız",
+      title: "Hızlı, Kolay, Güvenli — kazanmanız üçün hazırız",
       item1: "Hızlı",
       item2: "Kolay",
       item3: "Güvenli",
-      desc1: "Bahis kuponunuzu 3 tıkta oluşturun. Canlı oranlar milisaniyeler içinde güncellenir; sayfalar < 1 sn’de açılır.",
-      desc2: "60+ ödeme yöntemi, anında TL yatırma / çekme. Binlerce maç ve marketi akıllı filtrelerle saniyeler içinde bulun.",
-      desc3: "Curaçao lisanslı sertifikalı bahis sitesi. 256-bit SSL, bağımsız denetimler ve sorumlu oyun politikasıyla verileriniz güvende."
+      desc1: "Mərc kuponunuzu 3 kliklə yaradın. Canlı əmsallar millisaniyələrlə yenilənir; səhifələr < 1 saniyə ərzində açılır.",
+      desc2: "60+ ödəmə üsulu, anında TL yatırma / çekme. Binlerce maç ve marketi ağıllı filtrelerle saniyeler içində bulun.",
+      desc3: "Curaçao lisanslı sertifikatlı bahis sitesi. 256-bit SSL, müstəqil denetimler və məsuliyyətli oyun siyasəti ilə bağlı məlumatınız qorunur."
     },
     banners: {
-      title: "Kazanmaya Şimdi Başla!"
+      title: "Kazanmaya İndi Başla!"
     },
-
-     faq: {
-      title: "Sıkça Sorulan Sorular",
-      description: "Cevaplanmamış sorularınız için destek ekibimizle e-posta yoluyla iletişime geçin. Size yardımcı olmak için mümkün olan en kısa sürede yanıt vereceğiz.",
-      q1: "Ödeme yöntemleriniz nelerdir?",
-      a1: "Sipariş verdikten sonra veya sipariş verirken yeni bir hesap oluşturduysanız, müşteri hesabınızda her iki adresi (faturalandırma ve gönderim için) de düzenleyebilirsiniz.",
-      q2: "Bülteninize nereden abone olabilirim?",
+    faq: {
+      title: "Tez-tez Verilən Suallar",
+      description: "Cavablandırılmamış suallarınız üçün dəstək komandamızla e-poçt vasitəsilə əlaqə saxlayın. Sizə kömək etmək üçün ən qısa zamanda cavab verəcəyik.",
+      q1: "Ödəniş üsullarınız hansılardır?",
+      a1: "Sifariş verdikdən sonra və ya sifariş verərkən yeni hesab yaratmısınızsa, müştəri hesabınızda hər iki ünvanı (hesablaşma və çatdırılma üçün) redaktə edə bilərsiniz.",
+      q2: "Bülleteninizə haradan abunə ola bilərəm?",
       a2: "",
-      q3: "Bir derginin ücretsiz bir kopyasını örnek olarak sipariş edebilir miyim?",
-      a3: "", 
-      q4: "Telefon veya E-posta yoluyla sipariş kabul ediyor musunuz?",
+      q3: "Jurnalın pulsuz nüsxəsini nümunə kimi sifariş edə bilərəmmi?",
+      a3: "",
+      q4: "Telefon və ya E-poçt vasitəsilə sifariş qəbul edirsiniz?",
       a4: "",
-      q5: "Web sitenizde nerede müşteri hesabı açabilirim?",
+      q5: "Veb saytınızda müştəri hesabını harada aça bilərəm?",
       a5: "",
-      q6: "Sipariş vermek için bir hesap oluşturmam gerekiyor mu?",
+      q6: "Sifariş vermək üçün hesab yaratmalıyam?",
       a6: ""
-     },
-     subscribe: {
-      title: "Bültenimize abone olun içeriden erişim!",
-      description: "Topluluğumuza katılın ve heyecan verici fırsatları asla kaçırmayın",
-      placeholder: "E-postanızı girin",
-      privacy: "Verilerinize önem veriyoruz. Gizlilik politikamızı okuyun.",
-      button: "Abone Ol"
+    },
+    subscribe: {
+      title: "İnsayder əldə etmək üçün bülletenimizə abunə olun!",
+      description: "İcmamıza qoşulun və maraqlı fürsətləri heç vaxt qaçırmayın.",
+      placeholder: "E-poçt ünvanınızı daxil edin",
+      privacy: "Biz məlumatlarınızla maraqlanırıq. məxfilik siyasətimizi. oxuyun.",
+      button: "Abunə ol"
     },
     articles: {
       title: "Güncel Haberler ve Rehberler",
       card: {
-        title1: "Etkili ürün pazarlama teknikleri küçük işletmeler için",
-        excerpt1: "Ürün pazarlamasının dünyasına dalın ve hedef kitlenize etkili bir şekilde nasıl ulaşacağınızı ve onlarla nasıl etkileşim kuracağınızı öğrenin. Mar... ",
-        title2: "Gelir sağlamak için stratejiler",
-        excerpt2: "Ürün fikrinizi dönüştürmek için gerekli adımları öğrenin ...",
-        title3: "Ürün geliştirme stratejileri",
-        excerpt3: "Yönetmek için değerli teknikler ve stratejiler öğrenin...",
-        link: "Devamını Oku"
+        title1: "Kiçik bizneslər üçün effektiv məhsul marketinqi texnikaları",
+        excerpt1: "Məhsul marketinqi dünyasına dalın və hədəf auditoriyanıza effektiv şəkildə necə çatacağınızı və onlarla necə əlaqə quracağınızı öyrənin. Mövzuları araşdırın: mar... ",
+        title2: "Məhsul gəlirini artırmaq üçün strategiyalar",
+        excerpt2: "Məhsul ideyanızı reallaşdırmaq üçün vacib addımları öyrənin ...",
+        title3: "Məhsul inkişafı strategiyaları",
+        excerpt3: "İdarə etmək üçün dəyərli texnika və strategiyaları öyrənin...",
+        link: "Daha ətraflı"
       },
-      all: "Tüm yazıları görüntüle"
+      all: "Bütün yazılara bax"
     }
   }
 };
-
-
 
 function setLanguage(lang) {
   localStorage.setItem('lang', lang);
@@ -180,15 +177,13 @@ function setLanguage(lang) {
   setDirection(lang);
 }
 
-
 function setDirection(lang) {
   document.documentElement.dir = 'ltr';
   document.body.style.textAlign = '';
 }
 
-
 function getLanguage() {
-  return localStorage.getItem('lang') || 'en';
+  return localStorage.getItem('lang') || 'az'; // Default language set to 'az'
 }
 
 function applyTranslations(lang) {
@@ -261,8 +256,8 @@ function applyTranslations(lang) {
   document.querySelectorAll('[data-i18n="subscribe.privacy"]').forEach(el => el.textContent = t.subscribe.privacy);
   document.querySelectorAll('[data-i18n="subscribe.button"]').forEach(el => el.textContent = t.subscribe.button);
   document.querySelectorAll('input[name="email"]').forEach(el => {
-  if (t.subscribe.placeholder) el.setAttribute('placeholder', t.subscribe.placeholder);
-});
+    if (t.subscribe.placeholder) el.setAttribute('placeholder', t.subscribe.placeholder);
+  });
 
   // Articles block
   document.querySelectorAll('[data-i18n="articles.title"]').forEach(el => el.textContent = t.articles.title);
@@ -274,8 +269,7 @@ function applyTranslations(lang) {
   document.querySelectorAll('[data-i18n="articles.card.excerpt3"]').forEach(el => el.textContent = t.articles.card.excerpt3);
   document.querySelectorAll('[data-i18n="articles.card.link"]').forEach(el => el.textContent = t.articles.card.link);
   document.querySelectorAll('[data-i18n="articles.all"]').forEach(el => el.textContent = t.articles.all);
-} 
-
+}
 
 document.addEventListener('DOMContentLoaded', function() {
   const lang = getLanguage();
@@ -283,5 +277,5 @@ document.addEventListener('DOMContentLoaded', function() {
   setDirection(lang);
 });
 
-// Экспортируем функцию для глобального доступа (кастомный дропдаун)
+// Export function for global access (custom dropdown)
 window.setLanguage = setLanguage;
